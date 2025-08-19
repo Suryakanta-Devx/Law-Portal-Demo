@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creator Profile</title>
+  <style>
+    /* Background Animation */
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(270deg, #ff00cc, #333399, #00ffcc, #ff6600);
+      background-size: 600% 600%;
+      animation: bgAnim 15s ease infinite;
+      font-family: 'Poppins', sans-serif;
+    }
+    @keyframes bgAnim {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Profile full screen */
+    .profile {
+      text-align: center;
+      color: white;
+      width: 100%;
+      padding: 40px;
+    }
+
+    /* Profile picture */
+    .profile img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid white;
+      box-shadow: 0 0 30px cyan, 0 0 60px magenta;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .profile img:hover {
+      transform: scale(1.2) rotate(5deg);
+      box-shadow: 0 0 40px gold, 0 0 80px crimson;
+    }
+
+    /* Name and bio */
+    h1, h2, p {
+      margin: 15px 0;
+      text-shadow: 0 0 10px #fff, 0 0 20px cyan, 0 0 30px violet;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    h1:hover::after, h2:hover::after, p:hover::after {
+      content: " 🙏";
+    }
+
+    /* Social text links */
+    .social-links {
+      margin-top: 30px;
+    }
+    .social-links a {
+      display: inline-block;
+      margin: 15px 20px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      background: rgba(255,255,255,0.1);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px #fff, 0 0 20px #00f, 0 0 30px #0ff;
+      box-shadow: 0 0 15px rgba(255,255,255,0.6);
+      transition: 0.3s ease;
+    }
+    .social-links a:hover {
+      background: rgba(255,255,255,0.3);
+      box-shadow: 0 0 30px gold;
+      transform: scale(1.1);
+    }
+    .social-links a:hover::after {
+      content: " 🙏";
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile">
+    <img src="pic1.jpg" alt="My Picture">
+    <h1>Suryakanta Senapati</h1>
+    <h2>Electrical & Computer Engineer with a Programmer and Web Developer</h2>
+    <h3>Studied in Cuttack CDA Ajay Biny Institute of Technology</h3>
+    <p>Bhakt of Mahakaal 🔱</p>
+
+    <!-- Professional Social Links -->
+    <div class="social-links">
+      <a href="https://www.instagram.com/go_with_senapati?igsh=MTh6aXAxdnJwdnR5Zw==" target="_blank">Instagram</a>
+      <a href="https://github.com/Suryakanta-Devx?tab=overview&from=2025-07-01&to=2025-07-31" target="_blank">GitHub</a>
+      <a href="https://wa.me/+91 7848817688" target="_blank">WhatsApp</a>
+      <a href="senapatisuryakant4@gmail.com">Email Here You can Message me </a>
+    </div>
+  </div>
+
+</body>
+</html>

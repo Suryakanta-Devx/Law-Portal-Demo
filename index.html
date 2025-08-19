@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Law Portal — Demo / Educational</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-banner">Demo / Educational — <strong>Not an official government website</strong></div>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/ICLS_Logo.jpg" alt="Logo" class="logo" />
+      <div>
+        <h1>Law Portal — Demo</h1>
+        <p class="tag">Centralized Laws • Notifications • Judgements</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="laws.html">Laws</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="judgments.html">Judgements</a>
+      <a href="tenders.html">Tenders</a>
+      <a href="media.html">Media</a>
+      <a href="about.html">About</a>
+      <a href="Creator Profile.html">Creater Profile</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <div class="hero-left">
+        <h2>Central Law Repository — Demo</h2>
+        <p>Search laws, read notifications, download orders, and browse judgments — all in one place. (This is a demo design for academic/project use.)</p>
+
+        <div class="search-box">
+          <input id="global-search" placeholder="Search laws, notifications, judgments (try: 'tax', 'environment')" />
+          <button id="search-btn">Search</button>
+        </div>
+
+        <div class="quick-links">
+          <a href="laws.html" class="pill">Browse Laws</a>
+          <a href="notifications.html" class="pill">Latest Notifications</a>
+          <a href="judgements.html" class="pill">Search Judgements</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="notice-panel">
+          <h4>Latest Notifications</h4>
+          <ul id="home-notices">
+            <li><a href="notifications.html#n1">Notification: Model Rules for 2025 (sample)</a> <span class="date">08 Aug 2025</span></li>
+            <li><a href="notifications.html#n2">Order: Procedure Update — (sample)</a> <span class="date">02 Aug 2025</span></li>
+            <li><a href="notifications.html#n3">Circular: Filing Guidance (sample)</a> <span class="date">29 Jul 2025</span></li>
+          </ul>
+        </div>
+
+        <div class="downloads">
+          <h4>Quick Downloads</h4>
+          <a class="download-btn" href="images/doc-placeholder.pdf" download>Sample Law PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-row">
+      <div class="card small">
+        <h3>Laws</h3>
+        <p>Browse Acts, Rules and Codes by category.</p>
+        <a href="laws.html" class="btn">Explore</a>
+      </div>
+      <div class="card small">
+        <h3>Judgements</h3>
+        <p>Search judgments — sample UI, no real data.</p>
+        <a href="judgements.html" class="btn">Search</a>
+      </div>
+      <div class="card small">
+        <h3>Tenders</h3>
+        <p>Procurements & notices — example layout.</p>
+        <a href="tenders.html" class="btn">View</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> Law Portal — Demo</div>
+    <div class="credits">Made with ❤️ by Suryakanta Senapati</div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>

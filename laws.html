@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Laws — Law Portal Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-banner">Demo / Educational — <strong>Not an official government website</strong></div>
+  <header class="site-header">
+    <div class="brand"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/ICLS_Logo.jpg" alt="Logo" class="logo" /><div><h1>Law Portal — Demo</h1></div></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="laws.html" class="active">Laws</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="judgements.html">Judgements</a>
+      <a href="tenders.html">Tenders</a>
+      <a href="media.html">Media</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container content-page">
+    <h2>Acts & Codes</h2>
+
+    <div class="filter-row">
+      <select id="law-category">
+        <option value="">All Categories</option>
+        <option>Criminal Law</option>
+        <option>Civil Law</option>
+        <option>Taxation</option>
+        <option>Environmental</option>
+      </select>
+      <input id="law-search" placeholder="Search acts (e.g., 'Income Tax Act')" />
+      <button id="law-search-btn" class="btn small">Search</button>
+    </div>
+
+    <div id="laws-list" class="list-grid">
+      <!-- Sample law cards -->
+      <article class="law-card">
+        <h3>Sample Act — Demo Act, 2020</h3>
+        <p class="meta">Category: Civil • Last amended: 01 Jan 2024</p>
+        <p class="desc">Short summary: This is placeholder text for the demo law listing.</p>
+        <div class="card-actions">
+          <a href="images/doc-placeholder.pdf" download class="link">Download PDF</a>
+          <a href="#" class="link">View Details</a>
+        </div>
+      </article>
+
+      <article class="law-card">
+        <h3>Model Tax Code — Demo</h3>
+        <p class="meta">Category: Taxation • Last amended: 15 Mar 2023</p>
+        <p class="desc">Short summary: Placeholder description for testing UI.</p>
+        <div class="card-actions">
+          <a href="images/doc-placeholder.pdf" download class="link">Download PDF</a>
+          <a href="#" class="link">View Details</a>
+        </div>
+      </article>
+    </div>
+
+    <aside class="side-note card">
+      <h4>How to use (teacher)</h4>
+      <p>Replace sample PDF links with real PDFs. Maintain file names or update hrefs.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year-2"></span> Law Portal — Demo</div>
+    <div class="credits">Made with ❤️ by Gudu Bhai & Chattu</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

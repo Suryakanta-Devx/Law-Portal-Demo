@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Judgements — Law Portal Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-banner">Demo / Educational — <strong>Not an official government website</strong></div>
+  <header class="site-header">
+    <div class="brand"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/ICLS_Logo.jpg" alt="Logo" class="logo" /><div><h1>Law Portal — Demo</h1></div></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="laws.html">Laws</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="judgements.html" class="active">Judgements</a>
+      <a href="tenders.html">Tenders</a>
+      <a href="media.html">Media</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container content-page">
+    <h2>Judgements Search</h2>
+
+    <div class="filter-row">
+      <input id="judgement-query" placeholder="Search case name, citation, keywords (e.g., '2020', 'contract')" />
+      <select id="court-filter"><option value="">All Courts</option><option>Supreme Court</option><option>High Court</option></select>
+      <button id="judgement-search-btn" class="btn small">Search</button>
+    </div>
+
+    <div id="judgement-results" class="list-grid">
+      <article class="result-card card">
+        <h3>Sample Judgment: Demo vs. State (2021)</h3>
+        <p class="meta">Court: High Court • Citation: Demo HC 2021/123</p>
+        <p class="desc">Summary: This is a sample result. Link points to a placeholder PDF.</p>
+        <a class="link" href="images/doc-placeholder.pdf" download>Download Judgment (PDF)</a>
+      </article>
+      <!-- results appended by JS if user searches -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year-4"></span> Law Portal — Demo</div>
+    <div class="credits">Made with ❤️ by Gudu Bhai & Chattu</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
